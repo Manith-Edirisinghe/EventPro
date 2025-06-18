@@ -1,0 +1,295 @@
+@charset "UTF-8";
+
+* {
+	margin: 0px;
+	padding: 0px;
+}
+
+
+ body {
+    font-family: 'Roboto', sans-serif; 
+    line-height: 1.6;	
+	background: radial-gradient(circle, #ae7f28, #2c2b2b);
+	font-family: Arial, sans-serif;
+	display: flex;
+	flex-direction: column;
+	align-items: center; 
+	justify-content: center;
+	/* background-image: url('../Images/admin.jpg'); */
+}  
+
+/* Header Styles */
+header {
+    background-color: #2E2E2E;
+    padding: 20px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo h1 {
+    font-size: 30px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+nav ul li a:hover {
+    color: #f5a623;
+    transition: color 0.3s ease;
+}
+
+/* Align the nav and profile to the right */
+header nav, .profile {
+    margin-left: auto;
+}
+.profile {
+ position: relative;
+ margin-left: 20px;
+ 
+}
+ .profile-icon {
+ cursor: pointer;
+}
+
+.dropdown-content {
+display: none;
+position: absolute;
+right: 0;
+background-color: #f5a623;
+min-width: 160px;
+box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+z-index: 1;
+        }
+
+        .dropdown-content a {
+            color: black;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+        }
+
+        .dropdown-content a:hover {
+            background-color: #f1f1f1;
+        }
+
+        .profile:hover .dropdown-content {
+            display: block;
+        }
+
+
+
+.container {
+	display: flex;
+	width: 80%;
+	max-width: 1200px;
+	box-shadow: 0 6px 40px -6px;
+	border-radius: 18px;
+	overflow: hidden;
+	padding: 26px;
+	transition: all 400ms ease;
+	padding: 20px 20px 20px 20px;
+	margin-top: 150px;
+	margin-bottom: 150px;
+	margin-left: 150px;
+	margin-right: 150px;
+}
+
+.image-container img {
+	width: 100%;
+	height: 100%;
+	max-width: 620px;
+	object-fit: cover;
+	display: block;
+}
+
+.signin-container {
+	flex: 1;
+	background-image: url('./Photos/lo.jpeg');
+	background-size: cover;
+	background-position: center;
+	position: relative;
+	padding: 60px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	border-radius: 10px;
+	z-index: 1;
+}
+
+.signin-container::before {
+	content: "";
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background: rgba(255, 255, 255, 0.6);
+	backdrop-filter: blur(10px); /* Blur effect */
+	z-index: -1;
+}
+
+.signin-container h1 {
+	font-size: 30px;
+	font-weight: 600;
+	margin-bottom: 10px;
+	color: black;
+}
+
+.subtitle {
+	color: #0b0808;
+	margin-bottom: 30px;
+}
+
+.input-group {
+	margin-bottom: 20px;
+}
+
+.input-group label {
+	font-weight: 600;
+	display: block;
+	margin-bottom: 8px;
+	font-size: 20px;
+	font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.input-group input {
+	width: 100%;
+	padding: 12px 16px;
+	font-size: 1rem;
+	border: 1px solid #ddd;
+	border-radius: 4px;
+	transition: border-color 0.3s ease;
+}
+
+.input-group input:focus {
+	border-color: #0052cc;
+	outline: none;
+}
+
+.signin-btn {
+	cursor: pointer;
+	width: 200px;
+	padding: 0.375rem 0.75rem;
+	font-size: 1rem;
+	border-radius: 8px;
+	border: 1px solid transparent;
+	line-height: 1.5;
+	transition: all 400ms ease;
+	background-color: rgb(4, 18, 127);
+	border-color: #01121f;
+	color: #f2ecec;
+	font-weight: 500px;
+}
+
+.signin-btn:hover {
+	transform: scale(1.1);
+	box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.2);
+	background-color: rgb(33, 6, 79);
+	color: rgb(234, 241, 241);
+}
+
+/* Divider */
+.divider {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	margin: 20px 0;
+}
+
+.divider span {
+	background-color: #c8cdd7;
+	padding: 0 10px;
+	color: #0d0101;
+	border-radius: 9;
+}
+
+.divider::before, .divider::after {
+	content: "";
+	flex: 1;
+	height: 1px;
+	background-color: #ddd;
+}
+
+/* Sign Up Option */
+.signup-option {
+	text-align: center;
+	margin-top: 20px;
+}
+
+.signup-option a {
+	color: #0052cc;
+	text-decoration: none;
+	font-weight: 600;
+}
+
+.signup-option a:hover {
+	text-decoration: underline;
+}
+
+/* Footer Styles */
+.footer-content {
+    text-align: center; 
+    padding: 20px; 
+    background-color: #333; 
+    color: #fff;
+    margin-bottom: 0px  ;
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center; /* Align logo and text vertically */
+   justify-content: center; /* Center the logo and text */
+   margin-bottom: 10px; /* Space below the logo section */
+}
+
+.footer-logo img {
+    height: 40px; /* Adjust logo height */
+    margin-right: 10px; /* Space between logo and name */
+}
+
+.social-icons {
+    margin-top: 10px; /* Space above social icons */
+}
+.social-icons {
+    margin-top: 20px;
+    text-align: center; /* Centers the icons horizontally */
+}
+
+.social-icons a {
+    color: #fff;  /* White icons */
+    margin: 0 20px;  /* Adjusts spacing between icons */
+    font-size: 1.5rem;  /* Size of the icons */
+    transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: #f5a623;  /* Change color on hover */
+}
+.logo {
+    display: flex;
+    align-items: center; /* Vertically centers the logo and text */
+}
+
+.logo img {
+    height: 50px; /* Adjust height as needed */
+    margin-right: 10px; /* Space between logo and text */
+}
+
+h1 {
+    font-size: 1.5rem; 
+    color: #fff; 
+}

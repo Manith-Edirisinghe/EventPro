@@ -1,7 +1,11 @@
-# Compiled class file
+# ==========================
+# Java & Eclipse Web Project
+# ==========================
+
+# Compiled class files
 *.class
 
-# Log file
+# Log files
 *.log
 
 # BlueJ files
@@ -10,7 +14,7 @@
 # Mobile Tools for Java (J2ME)
 .mtj.tmp/
 
-# Package Files #
+# Java archive and package files
 *.jar
 *.war
 *.nar
@@ -19,6 +23,38 @@
 *.tar.gz
 *.rar
 
-# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
+# Virtual machine crash logs
 hs_err_pid*
 replay_pid*
+
+# ==========================
+# Eclipse IDE
+# ==========================
+
+.project
+.classpath
+.settings/
+bin/
+build/
+
+# ==========================
+# IntelliJ IDEA (if ever opened)
+# ==========================
+
+*.iml
+.idea/
+
+# ==========================
+# Operating System Files
+# ==========================
+
+.DS_Store
+Thumbs.db
+
+# ==========================
+# Backup & Temporary Files
+# ==========================
+
+*.tmp
+*.bak
+*.swp
