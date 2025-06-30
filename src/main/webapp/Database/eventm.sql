@@ -20,3 +20,28 @@ INSERT INTO `user` (fname, lname, email, uname, passwd) VALUES
 ('Yuhansi', 'Dinethma', 'Yuhadine@gmail.com', 'yuha', 'pizza123'),
 ('Sawandi', 'Dineshwari', 'sawandi@gmail.com', 'sawandi', 'sawandi123'),
 ('Manith', 'Ruwantha', 'mnmanith@gmail.com', 'manith', 'manith123');
+
+DROP TABLE IF EXISTS `payment`;
+CREATE TABLE payment (
+  paymentId INT AUTO_INCREMENT PRIMARY KEY,
+  eventType VARCHAR(45) NOT NULL,
+  quantity INT NOT NULL,
+  price DECIMAL(10, 2) NOT NULL,
+  paymentDate DATE
+);
+
+DROP TABLE IF EXISTS event;
+CREATE TABLE event (
+  id INT NOT NULL AUTO_INCREMENT,
+  title VARCHAR(45) NOT NULL,
+  description VARCHAR(80) NOT NULL,
+  location VARCHAR(45) NOT NULL,
+  category VARCHAR(45) NOT NULL,
+  ogName VARCHAR(45) NOT NULL,
+  ogEmail VARCHAR(45) NOT NULL,
+  ogContact VARCHAR(45) NOT NULL,
+  budget VARCHAR(45) NOT NULL,
+  audience VARCHAR(50) NOT NULL,
+  goals VARCHAR(90) NOT NULL,
+  PRIMARY KEY (id)
+);
