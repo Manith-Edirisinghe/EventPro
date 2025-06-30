@@ -31,14 +31,14 @@
 			<h1>Events.lk</h1>
 		</div>
 		<nav>
-			<ul>
-				<li><a href="#">Home</a></li>
-				<li><a href='#'>Events</a></li>
-				<li><a href="#">Booking</a></li>
-				<li><a href="#">Payment</a></li>
-				<li><a href="#">Feedbacks</a></li>
-			</ul>
-		</nav>
+        <ul>
+            <li><a href="index.jsp">Home</a></li>
+           <li><a href='#events'>Events</a></li>
+            <li><a href="insert.jsp">Booking</a></li>
+            <li><a href="Payment.jsp">Payment</a></li>
+            <li><a href="FeedbackInsert.jsp">Feedbacks</a></li>
+        </ul>
+    </nav>
 	</header>
 	
 	
