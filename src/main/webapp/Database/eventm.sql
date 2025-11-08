@@ -45,3 +45,15 @@ CREATE TABLE event (
   goals VARCHAR(90) NOT NULL,
   PRIMARY KEY (id)
 );
+ 
+CREATE TABLE `booking` (
+  `id` int NOT NULL AUTO_INCREMENT,
+  `event` varchar(255) NOT NULL,
+  `clientId` varchar(255) NOT NULL,
+  `eventDate` varchar(10) NOT NULL,
+  `startTime` varchar(10) NOT NULL,
+  `endTime` varchar(10) NOT NULL,
+  `guestCount` varchar(10) NOT NULL,
+  `note` varchar(255) DEFAULT NULL,
+  PRIMARY KEY (`id`)
+);
