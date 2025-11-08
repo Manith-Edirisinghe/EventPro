@@ -1,0 +1,75 @@
+@charset "UTF-8";
+body{
+    font-family: Arial, sans-serif;
+    background-color: #CCCCFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+form {
+    background-color: #03346E;
+    padding: 20px 20px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    color: white;
+    width: 100%;
+    max-width: 600px;
+    height: 650px;
+    margin-top:40px;
+    margin-bottom: 0;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Table and input styles */
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+td {
+    padding: 10px;
+    border: 1px  #ddd;
+}
+
+input[type="text"],
+input[type="date"],
+input[type="time"],
+select,
+textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    background-color: #03346E;
+    color: white;
+}
+
+textarea {
+    height: 100px;
+    resize: none;
+}
+
+/* Submit button */
+input[type="submit"] {
+    background-color: #F95454;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 1rem;
+}
+
+input[type="submit"]:hover {
+    background-color: #FF8A8A;
+}
